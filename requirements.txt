@@ -1,0 +1,8 @@
+numpy>=1.19.0
+scikit-image>=0.18.0
+scikit-learn>=0.24.0
+matplotlib>=3.3.0
+
+# Optional: For GeoTIFF conversion (Google Earth Engine exports)
+# rasterio>=1.2.0
+

@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Large data files (keep examples, exclude large datasets)
+*.npy
+*.tif
+*.tiff
+*.geotiff
+
+# Generated results (users can generate their own)
+bangalore_results/
+bangalore_formatted.npy
+bangalore_satellite.png
+bangalore_sentinel2_rgb.tif
+road_planning_comparison.png
+road_skeleton.png
+
+# Keep example images small
+!example*.png
+!*_example.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
